@@ -1,2 +1,2 @@
 # biodata-app
-Its is a full stack simple bio data app used to collect bio data from the user and also collected data is stored in the a table which can be easily accessed
+Bio-Data Collection App - Secure personal information management system built with Spring Boot. Features a modern web interface for collecting, storing, and viewing personal records including name, email, age, gender, and address. Includes database integration and comprehensive documentation for easy setup.
